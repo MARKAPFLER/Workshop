@@ -1,0 +1,7 @@
+1. git --version
+2. git config --global user.name "name"
+3. git config --global user.email "email"
+4. git init
+5. git branch -m master main
+6. git add hello.txt
+7. git status

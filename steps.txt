@@ -1,7 +1,14 @@
-1. git --version
-2. git config --global user.name "name"
-3. git config --global user.email "email"
-4. git init
-5. git branch -m master main
-6. git add hello.txt
-7. git status
+1.  git --version
+2.  git config --global user.name "name"
+3.  git config --global user.email "email"
+4.  git init
+5.  git branch -m master main
+6.  git add hello.txt
+       (Add a "." to add all the files in the folder.)
+7.  git status
+8.  git log
+10. git remote add origin "source"
+11. git push -u origin main
+12. git branch
+13. git branch "name"
+14. git switch "name"
